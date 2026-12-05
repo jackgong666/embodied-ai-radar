@@ -24,12 +24,11 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-04** · [full daily digest](daily/2026/2026-12-04.md)
+**2026-12-05** · [full daily digest](daily/2026/2026-12-05.md)
 
-- 🤏 [Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception](https://arxiv.org/abs/2612.04919)
-- 🦾 [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
-- 🚚 [Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents](https://arxiv.org/abs/2612.00752)
-- 🧠 [DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)
+- 🤏 [UA-WAM: Unified Action Representation For World Action Model](https://arxiv.org/abs/2612.03374)
+- 🦾 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747)
+- 🧠 [Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements](https://arxiv.org/abs/2612.05635)
 <!-- LATEST:END -->
 
 ## Featured
