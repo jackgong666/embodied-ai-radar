@@ -24,11 +24,9 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-05** · [full daily digest](daily/2026/2026-12-05.md)
+**2026-12-06** · [full daily digest](daily/2026/2026-12-06.md)
 
-- 🤏 [UA-WAM: Unified Action Representation For World Action Model](https://arxiv.org/abs/2612.03374)
-- 🦾 [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747)
-- 🧠 [Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements](https://arxiv.org/abs/2612.05635)
+- 🧠 [What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control](https://arxiv.org/abs/2612.05151)
 <!-- LATEST:END -->
 
 ## Featured
