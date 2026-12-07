@@ -24,9 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-06** · [full daily digest](daily/2026/2026-12-06.md)
+**2026-12-07** · [full daily digest](daily/2026/2026-12-07.md)
 
-- 🧠 [What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control](https://arxiv.org/abs/2612.05151)
+- 🤏 [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://arxiv.org/abs/2612.07985)
+- 🦾 [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450)
+- 🚚 [Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition](https://arxiv.org/abs/2612.07820)
+- 🧠 [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
 <!-- LATEST:END -->
 
 ## Featured
