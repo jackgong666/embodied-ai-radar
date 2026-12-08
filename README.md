@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-07** · [full daily digest](daily/2026/2026-12-07.md)
+**2026-12-08** · [full daily digest](daily/2026/2026-12-08.md)
 
-- 🤏 [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://arxiv.org/abs/2612.07985)
-- 🦾 [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450)
-- 🚚 [Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition](https://arxiv.org/abs/2612.07820)
-- 🧠 [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
+- 🤏 [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498)
+- 🦾 [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355)
+- 🚚 [A Layered Taxonomy for Industrial Mobile Robots: Determine What Robot Suits Your Requirements](https://arxiv.org/abs/2612.11283)
+- 🧠 [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628)
 <!-- LATEST:END -->
 
 ## Featured
