@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-08** · [full daily digest](daily/2026/2026-12-08.md)
+**2026-12-09** · [full daily digest](daily/2026/2026-12-09.md)
 
-- 🤏 [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498)
-- 🦾 [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355)
-- 🚚 [A Layered Taxonomy for Industrial Mobile Robots: Determine What Robot Suits Your Requirements](https://arxiv.org/abs/2612.11283)
-- 🧠 [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628)
+- 🤏 [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613)
+- 🦾 [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513)
+- 🚚 [Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand](https://arxiv.org/abs/2612.13398)
+- 🧠 [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
 <!-- LATEST:END -->
 
 ## Featured
