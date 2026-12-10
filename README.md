@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-09** · [full daily digest](daily/2026/2026-12-09.md)
+**2026-12-10** · [full daily digest](daily/2026/2026-12-10.md)
 
-- 🤏 [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613)
-- 🦾 [Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience](https://arxiv.org/abs/2612.13513)
-- 🚚 [Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand](https://arxiv.org/abs/2612.13398)
-- 🧠 [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
+- 🤏 [Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning](https://arxiv.org/abs/2612.15255)
+- 🦾 [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247)
+- 🚚 [Multiplicity Amnesia and Paralysis in LLM Data Agents](https://arxiv.org/abs/2612.15333)
+- 🧠 [Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)
 <!-- LATEST:END -->
 
 ## Featured
