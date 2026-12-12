@@ -24,12 +24,11 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-11** · [full daily digest](daily/2026/2026-12-11.md)
+**2026-12-12** · [full daily digest](daily/2026/2026-12-12.md)
 
-- 🤏 [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334)
-- 🦾 [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317)
-- 🚚 [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322)
-- 🧠 [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)
+- 🤏 [YOMO: You Only Move Once - Grasping While Moving](https://arxiv.org/abs/2612.16229)
+- 🦾 [BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)
+- 🧠 [PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)
 <!-- LATEST:END -->
 
 ## Featured
