@@ -24,11 +24,9 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-12** · [full daily digest](daily/2026/2026-12-12.md)
+**2026-12-13** · [full daily digest](daily/2026/2026-12-13.md)
 
-- 🤏 [YOMO: You Only Move Once - Grasping While Moving](https://arxiv.org/abs/2612.16229)
-- 🦾 [BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041)
-- 🧠 [PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)
+- 🧠 [Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato](https://arxiv.org/abs/2612.15903)
 <!-- LATEST:END -->
 
 ## Featured
