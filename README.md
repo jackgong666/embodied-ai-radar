@@ -32,6 +32,7 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Featured
 
 - 📌 [AnyGrasp in the wild: where it shows up in real robot systems](applications/anygrasp.md)
+- 📌 [Weekly #2: Grasping when depth lets you down, load-aware humanoids, and small policies for fixed cells](weekly/2026-W50.md)
 - 📌 [Weekly #1: Modular grasping vs. VLA, humanoid loco-manipulation, and composite robots in the factory](weekly/2026-W49.md)
 
 ## How it works
