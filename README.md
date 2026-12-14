@@ -24,9 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-13** · [full daily digest](daily/2026/2026-12-13.md)
+**2026-12-14** · [full daily digest](daily/2026/2026-12-14.md)
 
-- 🧠 [Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato](https://arxiv.org/abs/2612.15903)
+- 🤏 [MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance](https://arxiv.org/abs/2612.18388)
+- 🦾 [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951)
+- 🚚 [DiffusionPack: Offline Bin Packing with Custom Human Preferences](https://arxiv.org/abs/2612.18077)
+- 🧠 [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)
 <!-- LATEST:END -->
 
 ## Featured
