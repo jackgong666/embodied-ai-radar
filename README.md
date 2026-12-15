@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-14** · [full daily digest](daily/2026/2026-12-14.md)
+**2026-12-15** · [full daily digest](daily/2026/2026-12-15.md)
 
-- 🤏 [MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance](https://arxiv.org/abs/2612.18388)
-- 🦾 [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951)
-- 🚚 [DiffusionPack: Offline Bin Packing with Custom Human Preferences](https://arxiv.org/abs/2612.18077)
-- 🧠 [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)
+- 🤏 [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)
+- 🦾 [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962)
+- 🚚 [Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty](https://arxiv.org/abs/2612.21816)
+- 🧠 [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)
 <!-- LATEST:END -->
 
 ## Featured
