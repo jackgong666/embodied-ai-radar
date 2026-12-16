@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-15** · [full daily digest](daily/2026/2026-12-15.md)
+**2026-12-16** · [full daily digest](daily/2026/2026-12-16.md)
 
-- 🤏 [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)
-- 🦾 [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962)
-- 🚚 [Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty](https://arxiv.org/abs/2612.21816)
-- 🧠 [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)
+- 🤏 [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998)
+- 🦾 [How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences](https://arxiv.org/abs/2612.24717)
+- 🚚 [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122)
+- 🧠 [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](https://arxiv.org/abs/2612.24864)
 <!-- LATEST:END -->
 
 ## Featured
