@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-17** · [full daily digest](daily/2026/2026-12-17.md)
+**2026-12-18** · [full daily digest](daily/2026/2026-12-18.md)
 
-- 🤏 [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170)
-- 🦾 [FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives](https://arxiv.org/abs/2612.26546)
-- 🚚 [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](https://arxiv.org/abs/2612.26639)
-- 🧠 [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856)
+- 🤏 [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
+- 🦾 [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267)
+- 🚚 [Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes](https://arxiv.org/abs/2612.29101)
+- 🧠 [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375)
 <!-- LATEST:END -->
 
 ## Featured
