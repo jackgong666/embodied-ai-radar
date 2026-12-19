@@ -24,12 +24,10 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-18** · [full daily digest](daily/2026/2026-12-18.md)
+**2026-12-19** · [full daily digest](daily/2026/2026-12-19.md)
 
-- 🤏 [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
-- 🦾 [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267)
-- 🚚 [Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes](https://arxiv.org/abs/2612.29101)
-- 🧠 [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375)
+- 🤏 [Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics](https://arxiv.org/abs/2612.28126)
+- 🧠 [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082)
 <!-- LATEST:END -->
 
 ## Featured
