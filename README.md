@@ -24,10 +24,9 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-19** · [full daily digest](daily/2026/2026-12-19.md)
+**2026-12-20** · [full daily digest](daily/2026/2026-12-20.md)
 
-- 🤏 [Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics](https://arxiv.org/abs/2612.28126)
-- 🧠 [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082)
+- 🧠 [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2612.25728)
 <!-- LATEST:END -->
 
 ## Featured
