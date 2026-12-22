@@ -24,12 +24,11 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-21** · [full daily digest](daily/2026/2026-12-21.md)
+**2026-12-22** · [full daily digest](daily/2026/2026-12-22.md)
 
-- 🤏 [Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use](https://arxiv.org/abs/2612.30865)
-- 🦾 [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359)
-- 🚚 [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068)
-- 🧠 [Refusal Does Not Reliably Generalize When Models Are Embodied](https://arxiv.org/abs/2612.31228)
+- 🤏 [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](https://arxiv.org/abs/2612.34384)
+- 🦾 [UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.34636)
+- 🧠 [When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor](https://arxiv.org/abs/2612.34519)
 <!-- LATEST:END -->
 
 ## Featured
