@@ -24,11 +24,11 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-22** · [full daily digest](daily/2026/2026-12-22.md)
+**2026-12-23** · [full daily digest](daily/2026/2026-12-23.md)
 
-- 🤏 [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](https://arxiv.org/abs/2612.34384)
-- 🦾 [UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.34636)
-- 🧠 [When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor](https://arxiv.org/abs/2612.34519)
+- 🤏 [Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video](https://arxiv.org/abs/2612.37691)
+- 🦾 [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604)
+- 🚚 [Conformal Packet Delay Budget Estimation for TSN-5G Networks](https://arxiv.org/abs/2612.37468)
 <!-- LATEST:END -->
 
 ## Featured
