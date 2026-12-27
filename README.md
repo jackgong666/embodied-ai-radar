@@ -24,11 +24,9 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-26** · [full daily digest](daily/2026/2026-12-26.md)
+**2026-12-27** · [full daily digest](daily/2026/2026-12-27.md)
 
-- 🤏 [LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?](https://arxiv.org/abs/2612.40583)
-- 🦾 [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](https://arxiv.org/abs/2612.39819)
-- 🧠 [R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)
+- 🧠 [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092)
 <!-- LATEST:END -->
 
 ## Featured
