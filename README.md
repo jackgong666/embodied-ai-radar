@@ -24,9 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-27** · [full daily digest](daily/2026/2026-12-27.md)
+**2026-12-29** · [full daily digest](daily/2026/2026-12-29.md)
 
-- 🧠 [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092)
+- 🤏 [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193)
+- 🦾 [Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion](https://arxiv.org/abs/2612.45000)
+- 🚚 [Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring](https://arxiv.org/abs/2612.44581)
+- 🧠 [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130)
 <!-- LATEST:END -->
 
 ## Featured
