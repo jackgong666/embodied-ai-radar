@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-30** · [full daily digest](daily/2026/2026-12-30.md)
+**2026-12-31** · [full daily digest](daily/2026/2026-12-31.md)
 
-- 🤏 [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093)
-- 🦾 [Interpretable and Efficient Equivariant State Representations for Locomotion Policies](https://arxiv.org/abs/2612.46728)
-- 🚚 [RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization](https://arxiv.org/abs/2612.46452)
-- 🧠 [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896)
+- 🤏 [RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs](https://arxiv.org/abs/2612.48117)
+- 🦾 [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
+- 🚚 [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)
+- 🧠 [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454)
 <!-- LATEST:END -->
 
 ## Featured
