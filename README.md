@@ -24,12 +24,12 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2026-12-31** · [full daily digest](daily/2026/2026-12-31.md)
+**2027-01-01** · [full daily digest](daily/2027/2027-01-01.md)
 
-- 🤏 [RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs](https://arxiv.org/abs/2612.48117)
-- 🦾 [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
-- 🚚 [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)
-- 🧠 [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454)
+- 🤏 [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095)
+- 🦾 [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061)
+- 🚚 [Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](https://arxiv.org/abs/2612.49828)
+- 🧠 [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119)
 <!-- LATEST:END -->
 
 ## Featured
