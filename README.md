@@ -24,12 +24,11 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Latest
 
 <!-- LATEST:START -->
-**2027-01-01** · [full daily digest](daily/2027/2027-01-01.md)
+**2027-01-02** · [full daily digest](daily/2027/2027-01-02.md)
 
-- 🤏 [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095)
-- 🦾 [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061)
-- 🚚 [Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](https://arxiv.org/abs/2612.49828)
-- 🧠 [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119)
+- 🤏 [DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation](https://arxiv.org/abs/2612.50100)
+- 🦾 [DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions](https://arxiv.org/abs/2612.49972)
+- 🧠 [From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies](https://arxiv.org/abs/2612.49918)
 <!-- LATEST:END -->
 
 ## Featured
