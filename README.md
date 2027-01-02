@@ -34,9 +34,9 @@ Maintained by an engineer who ships these systems: AnyGrasp-based picking, human
 ## Featured
 
 - 📌 [AnyGrasp in the wild: where it shows up in real robot systems](applications/anygrasp.md)
+- 📌 [Weekly #5: The learned grasp detector gets competition, and base pose, odometry and normalization decide the rest](weekly/2026-W53.md)
 - 📌 [Weekly #4: Keep the trained model, fix the layer around it: grasp re-ranking, joint gains, and crooked parts](weekly/2026-W52.md)
 - 📌 [Weekly #3: The failures around the grasp: blind retreats, bad base poses, and a moved camera](weekly/2026-W51.md)
-- 📌 [Weekly #2: Grasping when depth lets you down, load-aware humanoids, and small policies for fixed cells](weekly/2026-W50.md)
 
 ## How it works
 
